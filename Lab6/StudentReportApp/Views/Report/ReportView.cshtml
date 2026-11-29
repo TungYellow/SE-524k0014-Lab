@@ -1,0 +1,36 @@
+@model StudentReportApp.Models.StudentReportViewModel
+@{
+    ViewBag.Title = "Student Report";
+}
+<style>
+    table.report { width: 100%; border-collapse: collapse; }
+    table.report th, table.report td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+    table.report th { background-color: #f2f2f2; }
+</style>
+<div class="no-print mb-3">
+    <button onclick="window.print()" class="btn btn-primary">Print</button>
+    @Html.ActionLink("Export CSV", "ExportCsv", new { fromDate = Model.FromDate.ToString("yyyy-MM-dd"), toDate = Model.ToDate.ToString("yyyy-MM-dd") }, new { @class = "btn btn-outline-secondary" })
+    @Html.ActionLink("New search", "Index", null, new { @class = "btn btn-link" })
+</div>
+<h2>Student Report</h2>
+<p>Birth date from <strong>@Model.FromDate.ToString("dd/MM/yyyy")</strong> to <strong>@Model.ToDate.ToString("dd/MM/yyyy")</strong> · @Model.Students.Count student(s)</p>
+<table class="report">
+    <thead>
+        <tr><th>ID</th><th>Name</th><th>Birth Date</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var student in Model.Students)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.Name</td>
+                <td>@student.BirthDate.ToShortDateString()</td>
+            </tr>
+        }
+        @if (Model.Students.Count == 0)
+        {
+            <tr><td colspan="3"><em>No students in this range.</em></td></tr>
+        }
+    </tbody>
+</table>
+<p class="text-muted small mt-3">Report generated @DateTime.Now.ToString("dd/MM/yyyy HH:mm") · Developed by Nguyễn Tùng Anh</p>

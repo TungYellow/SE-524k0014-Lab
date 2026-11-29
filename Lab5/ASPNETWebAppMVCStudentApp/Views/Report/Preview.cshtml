@@ -1,0 +1,23 @@
+@model ASPNETWebAppMVCStudentApp.Models.StudentReportViewModel
+@{
+    ViewBag.Title = "Student Report – Preview";
+}
+<div class="no-print mb-3">
+    <button onclick="window.print()" class="btn btn-primary">Print</button>
+    @Html.ActionLink("Back", "Index", null, new { @class = "btn btn-link" })
+</div>
+<div class="border p-4 bg-white">
+    <h3 class="text-center mb-1">Student List for Selected Course</h3>
+    <p class="text-center text-muted">Course: <strong>@Model.CourseTitle</strong> (ID @Model.CourseID) · Printed @DateTime.Now.ToString("dd/MM/yyyy HH:mm")</p>
+    <table class="table table-bordered">
+        <thead><tr><th>Student ID</th><th>First Name</th><th>Last Name</th><th class="text-end">Grade</th></tr></thead>
+        <tbody>
+        @foreach (var r in Model.Rows)
+        {
+            <tr><td>@r.StudentID</td><td>@r.FirstName</td><td>@r.LastName</td><td class="text-end">@(r.Grade.HasValue ? r.Grade.Value.ToString("0.00") : "-")</td></tr>
+        }
+        </tbody>
+    </table>
+    <p class="mb-0">Total students: <strong>@Model.Rows.Count</strong>@if (Model.Rows.Any(r => r.Grade.HasValue)) { <span> · Average grade: <strong>@Model.Rows.Where(r => r.Grade.HasValue).Average(r => r.Grade.Value).ToString("0.00")</strong></span> }</p>
+    <p class="text-muted small mt-3 mb-0">Developed by Nguyễn Tùng Anh – 524K0014</p>
+</div>

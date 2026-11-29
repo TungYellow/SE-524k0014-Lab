@@ -1,0 +1,16 @@
+@page "{id:int?}"
+@model SchoolAppCoreRazor.Pages.Enrollments.DetailsModel
+@{
+    ViewData["Title"] = "Details Enrollment";
+}
+<h1>Details Enrollment</h1>
+<hr />
+<dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Enrollment.CourseID)</dt>
+        <dd class="col-sm-9">@Model.Enrollment.Course?.Title</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Enrollment.StudentID)</dt>
+        <dd class="col-sm-9">@Model.Enrollment.Student?.FullName</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Enrollment.Grade)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Enrollment.Grade)</dd>
+</dl>
+<div><a asp-page="./Edit" asp-route-id="@Model.Enrollment.EnrollmentID">Edit</a> | <a asp-page="./Index">Back to List</a></div>

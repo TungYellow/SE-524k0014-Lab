@@ -1,0 +1,6 @@
+[submodule "GroupAssignments/TicketVendingMachine"]
+	path = GroupAssignments/TicketVendingMachine
+	url = https://github.com/PhamMinh-777/Ticket-Vending-Machine
+[submodule "GroupAssignments/B2BWholesale"]
+	path = GroupAssignments/B2BWholesale
+	url = https://github.com/NamDucDoan121106/B2bWholesale

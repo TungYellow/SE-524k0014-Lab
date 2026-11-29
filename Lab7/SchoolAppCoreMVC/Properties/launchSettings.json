@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SchoolAppCoreMVC": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "applicationUrl": "https://localhost:7638;http://localhost:5638",
+      "environmentVariables": { "ASPNETCORE_ENVIRONMENT": "Development" }
+    }
+  }
+}

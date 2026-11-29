@@ -1,0 +1,27 @@
+@model IEnumerable<ASPNETWebAppMVCStudentApp.Models.Enrollment>
+@{
+    ViewBag.Title = "Enrollments";
+}
+<h2>Enrollments</h2>
+<p class="no-print">@Html.ActionLink("Create New", "Create", null, new { @class = "btn btn-primary" })</p>
+<table class="table table-striped table-hover">
+    <tr>
+            <th>@Html.DisplayNameFor(m => m.CourseID)</th>
+            <th>@Html.DisplayNameFor(m => m.StudentID)</th>
+            <th>@Html.DisplayNameFor(m => m.Grade)</th>
+        <th></th>
+    </tr>
+@foreach (var item in Model)
+{
+    <tr>
+            <td>@(item.Course == null ? "" : item.Course.Title)</td>
+            <td>@(item.Student == null ? "" : item.Student.FullName)</td>
+            <td>@Html.DisplayFor(m => item.Grade)</td>
+        <td class="no-print">
+            @Html.ActionLink("Edit", "Edit", new { id = item.EnrollmentID }) |
+            @Html.ActionLink("Details", "Details", new { id = item.EnrollmentID }) |
+            @Html.ActionLink("Delete", "Delete", new { id = item.EnrollmentID })
+        </td>
+    </tr>
+}
+</table>

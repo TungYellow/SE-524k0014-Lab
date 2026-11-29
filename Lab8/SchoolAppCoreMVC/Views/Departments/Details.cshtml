@@ -1,0 +1,15 @@
+@model SchoolAppCoreMVC.Models.Department
+@{
+    ViewData["Title"] = "Department Details";
+}
+<h1>Department Details</h1>
+<hr />
+<dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.DepartmentName)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.DepartmentName)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Budget)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Budget)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.StartDate)</dt>
+        <dd class="col-sm-9">@Model.StartDate.ToString("dd/MM/yyyy")</dd>
+</dl>
+<div><a asp-action="Edit" asp-route-id="@Model.DepartmentID">Edit</a> | <a asp-action="Index">Back to List</a></div>

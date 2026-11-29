@@ -1,0 +1,15 @@
+@model SchoolAppCoreMVC.Models.Course
+@{
+    ViewData["Title"] = "Course Details";
+}
+<h1>Course Details</h1>
+<hr />
+<dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Title)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Title)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Credits)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Credits)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.DepartmentID)</dt>
+        <dd class="col-sm-9">@Model.Department?.DepartmentName</dd>
+</dl>
+<div><a asp-action="Edit" asp-route-id="@Model.CourseID">Edit</a> | <a asp-action="Index">Back to List</a></div>

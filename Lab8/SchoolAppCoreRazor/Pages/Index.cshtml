@@ -1,0 +1,14 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+<h1 class="display-6">School Management – ASP.NET Core Razor Pages</h1>
+<p class="text-muted">SE Lab 8 (Code First) · Exercise 1 · Developed by Nguyễn Tùng Anh – 524K0014</p>
+<div class="row g-3">
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-page="/Departments/Index"><div class="display-6">@Model.Counts["Departments"]</div><div>Departments</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-page="/Instructors/Index"><div class="display-6">@Model.Counts["Instructors"]</div><div>Instructors</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-page="/Courses/Index"><div class="display-6">@Model.Counts["Courses"]</div><div>Courses</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-page="/Students/Index"><div class="display-6">@Model.Counts["Students"]</div><div>Students</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-page="/Enrollments/Index"><div class="display-6">@Model.Counts["Enrollments"]</div><div>Enrollments</div></a></div>
+</div>

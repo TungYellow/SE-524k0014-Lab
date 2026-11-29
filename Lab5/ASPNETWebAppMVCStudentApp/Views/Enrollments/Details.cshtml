@@ -1,0 +1,14 @@
+@model ASPNETWebAppMVCStudentApp.Models.Enrollment
+@{
+    ViewBag.Title = "Enrollment Details";
+}
+<h2>Enrollment Details</h2>
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.CourseID)</dt>
+    <dd class="col-sm-9">@(Model.Course == null ? "" : Model.Course.Title)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.StudentID)</dt>
+    <dd class="col-sm-9">@(Model.Student == null ? "" : Model.Student.FullName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Grade)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Grade)</dd>
+</dl>
+<p>@Html.ActionLink("Edit", "Edit", new { id = Model.EnrollmentID }) | @Html.ActionLink("Back to List", "Index")</p>

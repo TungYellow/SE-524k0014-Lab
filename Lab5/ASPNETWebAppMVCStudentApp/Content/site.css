@@ -1,0 +1,5 @@
+.table th { background:#e8f1fb; }
+footer { margin-top: 12px; }
+.field-validation-error { color:#b00; }
+.input-validation-error { border-color:#b00; }
+@media print { nav, .no-print, footer { display:none !important; } }

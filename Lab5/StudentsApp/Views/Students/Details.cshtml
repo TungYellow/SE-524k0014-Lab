@@ -1,0 +1,16 @@
+@model StudentsApp.Models.tblStudent
+@{
+    ViewBag.Title = "tblStudent Details";
+}
+<h2>tblStudent Details</h2>
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.FirstName)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.FirstName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.LastName)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.LastName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Email)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.Email)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.EnrollmentDate)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.EnrollmentDate)</dd>
+</dl>
+<p>@Html.ActionLink("Edit", "Edit", new { id = Model.StudentID }) | @Html.ActionLink("Back to List", "Index")</p>

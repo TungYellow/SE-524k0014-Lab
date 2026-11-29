@@ -1,0 +1,20 @@
+@page "{id:int?}"
+@model SchoolAppCoreRazor.Pages.Courses.DeleteModel
+@{
+    ViewData["Title"] = "Delete Course";
+}
+<h1>Delete Course</h1>
+<h4 class="text-danger">Are you sure you want to delete this?</h4>
+<hr />
+<dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Course.Title)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Course.Title)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Course.Credits)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Course.Credits)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Course.DepartmentID)</dt>
+        <dd class="col-sm-9">@Model.Course.Department?.DepartmentName</dd>
+</dl>
+<form method="post">
+    <input type="hidden" asp-for="Course.CourseID" />
+    <input type="submit" value="Delete" class="btn btn-danger" /> <a asp-page="./Index" class="btn btn-link">Back to List</a>
+</form>

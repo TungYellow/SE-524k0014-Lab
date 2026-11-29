@@ -1,0 +1,33 @@
+@model SchoolAppCoreMVC.Models.Enrollment
+@{
+    ViewData["Title"] = "Edit Enrollment";
+}
+<h1>Edit Enrollment</h1>
+<hr />
+<div class="row">
+    <div class="col-md-5">
+        <form asp-action="Edit">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <input type="hidden" asp-for="EnrollmentID" />
+        <div class="mb-3">
+            <label asp-for="CourseID" class="form-label"></label>
+            <select asp-for="CourseID" class="form-select" asp-items="ViewBag.CourseID"><option value="">-- select --</option></select>
+            <span asp-validation-for="CourseID" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="StudentID" class="form-label"></label>
+            <select asp-for="StudentID" class="form-select" asp-items="ViewBag.StudentID"><option value="">-- select --</option></select>
+            <span asp-validation-for="StudentID" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Grade" class="form-label"></label>
+            <input asp-for="Grade" class="form-control" />
+            <span asp-validation-for="Grade" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <input type="submit" value="Save" class="btn btn-primary" />
+            <a asp-action="Index" class="btn btn-link">Back to List</a>
+        </div>
+        </form>
+    </div>
+</div>

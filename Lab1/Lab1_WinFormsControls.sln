@@ -1,0 +1,19 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab1_WinFormsControls", "Lab1_WinFormsControls\Lab1_WinFormsControls.csproj", "{6ED36F5C-B2D0-49C2-A779-238AF3DB25A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ED36F5C-B2D0-49C2-A779-238AF3DB25A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ED36F5C-B2D0-49C2-A779-238AF3DB25A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ED36F5C-B2D0-49C2-A779-238AF3DB25A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ED36F5C-B2D0-49C2-A779-238AF3DB25A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+@page "{id:int?}"
+@model SchoolAppCoreRazor.Pages.Students.DetailsModel
+@{
+    ViewData["Title"] = "Details Student";
+}
+<h1>Details Student</h1>
+<hr />
+<dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Student.FirstName)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Student.FirstName)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Student.LastName)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(m => Model.Student.LastName)</dd>
+        <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Student.EnrollmentDate)</dt>
+        <dd class="col-sm-9">@Model.Student.EnrollmentDate.ToString("dd/MM/yyyy")</dd>
+</dl>
+<div><a asp-page="./Edit" asp-route-id="@Model.Student.StudentID">Edit</a> | <a asp-page="./Index">Back to List</a></div>

@@ -1,0 +1,14 @@
+@model ASPNETWebAppMVCStudentApp.Models.Instructor
+@{
+    ViewBag.Title = "Instructor Details";
+}
+<h2>Instructor Details</h2>
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.FirstName)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.FirstName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.LastName)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.LastName)</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.HireDate)</dt>
+    <dd class="col-sm-9">@Html.DisplayFor(m => m.HireDate)</dd>
+</dl>
+<p>@Html.ActionLink("Edit", "Edit", new { id = Model.InstructorID }) | @Html.ActionLink("Back to List", "Index")</p>

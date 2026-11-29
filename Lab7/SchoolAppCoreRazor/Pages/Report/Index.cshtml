@@ -1,0 +1,33 @@
+@page
+@model SchoolAppCoreRazor.Pages.Report.IndexModel
+@{
+    ViewData["Title"] = "Student Report";
+}
+<h1>Student Report</h1>
+<form method="get" class="row g-2 align-items-end no-print mb-3">
+    <div class="col-md-5">
+        <label class="form-label" for="courseId">Select course</label>
+        <select id="courseId" name="courseId" class="form-select" asp-items="Model.Courses"><option value="">-- all courses --</option></select>
+    </div>
+    <div class="col-auto"><button type="submit" class="btn btn-primary">Preview</button></div>
+    <div class="col-auto"><button type="submit" name="handler" value="Csv" class="btn btn-outline-secondary">Export CSV</button></div>
+    <div class="col-auto"><button type="button" onclick="window.print()" class="btn btn-outline-primary">Print / Save as PDF</button></div>
+</form>
+<div class="border bg-white p-4">
+    <h3 class="text-center mb-0">Student List for Selected Course</h3>
+    <p class="text-center text-muted">@(Model.CourseTitle ?? "All courses") · @Model.Rows.Count row(s) · @DateTime.Now.ToString("dd/MM/yyyy HH:mm")</p>
+    <table class="table table-bordered">
+        <thead><tr><th>Student ID</th><th>First name</th><th>Last name</th><th>Course</th><th class="text-end">Grade</th></tr></thead>
+        <tbody>
+        @foreach (var r in Model.Rows)
+        {
+            <tr><td>@r.StudentID</td><td>@r.FirstName</td><td>@r.LastName</td><td>@r.Course</td><td class="text-end">@r.Grade?.ToString("0.00")</td></tr>
+        }
+        </tbody>
+    </table>
+    @if (Model.Rows.Any(r => r.Grade.HasValue))
+    {
+        <p class="mb-0">Average grade: <strong>@Model.Rows.Where(r => r.Grade.HasValue).Average(r => r.Grade!.Value).ToString("0.00")</strong></p>
+    }
+    <p class="text-muted small mt-3 mb-0">Developed by Nguyễn Tùng Anh – 524K0014</p>
+</div>

@@ -1,0 +1,12 @@
+@{
+    ViewData["Title"] = "Home";
+}
+<h1 class="display-6">School Management – ASP.NET Core MVC</h1>
+<p class="text-muted">SE Lab 8 (Code First) · Exercise 2 · Developed by Nguyễn Tùng Anh – 524K0014</p>
+<div class="row g-3">
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-controller="Departments" asp-action="Index"><div class="display-6">@ViewBag.Departments</div><div>Departments</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-controller="Instructors" asp-action="Index"><div class="display-6">@ViewBag.Instructors</div><div>Instructors</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-controller="Courses" asp-action="Index"><div class="display-6">@ViewBag.Courses</div><div>Courses</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-controller="Students" asp-action="Index"><div class="display-6">@ViewBag.Students</div><div>Students</div></a></div>
+    <div class="col-md-2"><a class="card card-stat text-center p-3" asp-controller="Enrollments" asp-action="Index"><div class="display-6">@ViewBag.Enrollments</div><div>Enrollments</div></a></div>
+</div>

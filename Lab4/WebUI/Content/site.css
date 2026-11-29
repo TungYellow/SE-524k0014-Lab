@@ -1,0 +1,14 @@
+body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f9; color: #222; }
+header { background: #005493; color: #fff; display: flex; align-items: center; gap: 24px; padding: 10px 24px; }
+header .brand { font-weight: 700; font-size: 18px; }
+header .user { margin-left: auto; } header a, .menu-item { color: #fff !important; padding: 4px 10px; text-decoration: none; }
+.submenu { background: #fff; border: 1px solid #ccc; } .submenu a { color: #005493 !important; padding: 6px 12px; display: block; }
+main { max-width: 1100px; margin: 24px auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+footer { text-align: center; color: #555; font-size: 13px; padding: 16px; }
+.grid { border-collapse: collapse; width: 100%; margin-top: 12px; } .grid th { background: #005493; color: #fff; } .grid td, .grid th { padding: 6px 10px; border: 1px solid #ddd; }
+.form-row { margin: 8px 0; } .form-row label, .form-row span.lbl { display: inline-block; width: 110px; }
+input[type=text], input[type=password], select { padding: 5px 8px; border: 1px solid #bbb; border-radius: 4px; min-width: 220px; }
+input[type=submit], .btn { background: #005493; color: #fff; border: 0; padding: 7px 16px; border-radius: 4px; cursor: pointer; margin-right: 6px; }
+.message { display: block; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; } .ok { background: #e3f4e6; color: #1d6b2c; } .error { background: #fde8e8; color: #a11; }
+.login { max-width: 380px; margin: 80px auto; }
+.cards a { display: inline-block; width: 200px; padding: 18px; margin: 8px; background: #e8f1fb; border-radius: 8px; color: #005493; text-decoration: none; font-weight: 600; }

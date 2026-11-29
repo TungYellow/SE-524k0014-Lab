@@ -1,0 +1,16 @@
+@model ASPNETWebAppMVCStudentApp.Models.CourseViewModel
+@{
+    ViewBag.Title = "Student Report";
+}
+<h2>Student Report</h2>
+<p class="text-muted">Choose a course, then preview the list of enrolled students or export it to PDF (RDLC).</p>
+@using (Html.BeginForm("Generate", "Report", FormMethod.Post, new { target = "_self" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="mb-3 col-md-6">
+        @Html.LabelFor(m => m.SelectedCourseID, new { @class = "form-label" })
+        @Html.DropDownListFor(m => m.SelectedCourseID, Model.Courses, new { @class = "form-select" })
+    </div>
+    <button type="submit" name="reportAction" value="preview" class="btn btn-primary">Print Preview</button>
+    <button type="submit" name="reportAction" value="export" class="btn btn-secondary">Export to PDF</button>
+}

@@ -1,0 +1,8 @@
+html { font-size: 15px; position: relative; min-height: 100%; }
+body { margin-bottom: 60px; background: #f6f8fb; }
+.navbar-school { background: #005493; }
+.table th { background: #e8f1fb; }
+.card-stat { text-decoration: none; }
+.card-stat:hover { box-shadow: 0 .25rem .75rem rgba(0,0,0,.12); }
+.footer { position: absolute; bottom: 0; width: 100%; line-height: 50px; white-space: nowrap; }
+@media print { nav, footer, .no-print { display: none !important; } body { background: #fff; } }
