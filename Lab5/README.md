@@ -1,14 +1,8 @@
-# Lab 5 – ASP.NET MVC (.NET Framework), Database First
+# Lab 5 – Source Code Management with GitHub and Visual Studio
 
-Run `Database/Lab5.sql` (creates **StudentsDB** and **SchoolMvcDB**).
-
-* `StudentsApp` – section 1: `StudentsController` + views (list / create / edit / details / delete) on `tblStudents`.
-* `ASPNETWebAppMVCStudentApp` – Exercise 2–4:
-  * CRUD for Departments, Instructors, Courses, Students, Enrollments (menu in `_Layout.cshtml`, dropdowns for foreign keys, search box).
-  * **Exercise 3 (challenge):** `tblUser` table, `AccountController` login page is the first screen (global `LoginRequiredAttribute`),
-    passwords stored as SHA-256 hashes, wrong login shows an error and asks to re-enter. Demo: `admin / admin123`.
-  * **Exercise 4:** `ReportController` – choose a course → **Print Preview** (HTML, printable) or **Export to PDF** with the RDLC report
-    `Reports/StudentReport.rdlc` (NuGet `Microsoft.ReportingServices.ReportViewerControl.WebForms`).
-* Exercise 1 (GitHub): the project is versioned in this repository.
-
-The school database is named `SchoolMvcDB` so it does not overwrite the different `SchoolDB` schema from Lab 2.
+* `Report/524K0014_NguyenTungAnh_Lab5.docx` – lab report (submitted on eLearning; Exercise 3 section added).
+* `WinFormsStudentApp.sln` – the Windows Forms project used in the exercises:
+  * Exercise 1 – create the repository on GitHub (with README) → *File → Clone Repository* → add the project → commit → push.
+  * Exercise 2 – *Initialize Repository* in Visual Studio → empty GitHub repository → add remote `origin` → commit → push.
+  * Exercise 3 – invite a collaborator, both push/pull, resolve a merge conflict in `Form1.cs`.
+* This whole repository (`SE-524k0014-Lab`) is itself managed with Git/GitHub in the same way.

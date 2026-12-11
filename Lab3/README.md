@@ -9,4 +9,4 @@ Solution `Exer1App.sln`:
 * **WinFormUI** – Exercise 1 `CustomerForm` (Add / Get / Update / Delete + grid), Exercise 2 `LoginForm`, Exercise 3 `MainForm` with MenuStrip → Customers, Products, Suppliers.
 * **SchoolWinFormUI** – Homework: the Lab 2 School Management System rebuilt on the same DAL/BLL (Login → Main → Students/Courses/Instructors/Departments + Enrollments).
 
-Run `Database/Lab3.sql` (LabDB) and `../Lab2/Database/Lab2.sql` (SchoolDB). Set **WinFormUI** or **SchoolWinFormUI** as the startup project. Login `admin / admin123`.
+Run `Database/Lab3.sql` (LabDB) and `Database/SchoolDB.sql` (SchoolDB). Set **WinFormUI** or **SchoolWinFormUI** as the startup project. Login `admin / admin123`.

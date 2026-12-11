@@ -1,6 +1,6 @@
 /* SE Lab 4 – database script (Nguyễn Tùng Anh – 524K0014)
    LabDB  : Exercise 1–3 (Customers, Products, Suppliers, tblUsers)
-   SchoolDB: Homework – run Lab2/Database/Lab2.sql (same School Management schema as Lab 2). */
+   SchoolDB: Homework – run SchoolDB.sql in the same folder. */
 IF DB_ID('LabDB') IS NULL CREATE DATABASE LabDB;
 GO
 USE LabDB;
